@@ -2,6 +2,11 @@
 #
 .DS_Store
 
+# Environment variables (VERY IMPORTANT)
+.env
+**/.env
+
+
 # Xcode
 #
 build/
